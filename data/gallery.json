@@ -4,10 +4,10 @@
   },
   "recency": {
     "months": 3,
-    "cutoff": "2026-09-22T02:39:53.263Z",
+    "cutoff": "2026-09-22T16:42:21.638Z",
     "graphApi": false
   },
-  "fetchedAt": "2026-12-22T02:40:30.211Z",
+  "fetchedAt": "2026-12-22T16:42:55.300Z",
   "slideCount": 1,
   "slides": [
     {
@@ -16,7 +16,7 @@
       "alt": "Inspired Interiors remodeling project",
       "source": "facebook-photos",
       "addedAt": "2026-12-10T00:02:33.691Z",
-      "lastSeenAt": "2026-12-22T02:40:30.096Z",
+      "lastSeenAt": "2026-12-22T16:42:55.234Z",
       "postedAt": null
     }
   ]
